@@ -1,0 +1,11 @@
+/* products.component.css */
+.card-img-top {
+  height: 250px;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+.card-title {
+  font-weight: 600;
+}
+
+
